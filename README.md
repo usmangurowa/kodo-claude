@@ -4,6 +4,8 @@ Track your agentic coding sessions from [Claude Code CLI](https://docs.anthropic
 
 ## Installation
 
+### Option A — npm (recommended)
+
 ```bash
 npm install -g kodo-claude
 kodo-claude setup
@@ -15,6 +17,18 @@ kodo-claude setup
 2. Automatically register the required hooks in `~/.claude/settings.json`
 
 That's it. Start Claude Code — your sessions are tracked.
+
+### Option B — Claude plugin marketplace
+
+If you use the [Claude Code plugin system](https://code.claude.com/docs/en/plugins):
+
+```bash
+/plugin marketplace add usmangurowa/kodo-claude
+/plugin install kodo-claude@kodo
+kodo-claude setup
+```
+
+Run `kodo-claude setup` after installing to configure your API key.
 
 ---
 

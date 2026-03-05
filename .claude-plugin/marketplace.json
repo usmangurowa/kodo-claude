@@ -6,8 +6,8 @@
   "owner": { "name": "usmangurowa" },
   "plugins": [
     {
-      "name": "kodo-claude",
-      "source": { "source": "npm", "package": "kodo-claude" },
+      "name": "@kodocodes/claude-code",
+      "source": { "source": "npm", "package": "@kodocodes/claude-code" },
       "description": "Intelligent session tracking for Claude Code — sessions, AI insights, and standup generation for developers.",
       "homepage": "https://github.com/usmangurowa/kodo-claude",
       "category": "productivity",

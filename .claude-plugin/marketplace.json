@@ -3,7 +3,7 @@
   "metadata": {
     "description": "Kodo — intelligent session tracking that understands your workflow, not just hours."
   },
-  "owner": { "name": "Kodo" },
+  "owner": { "name": "usmangurowa" },
   "plugins": [
     {
       "name": "kodo-claude",

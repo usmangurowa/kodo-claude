@@ -13,7 +13,7 @@ kodo-claude setup
 
 `setup` will:
 
-1. Ask for your API key (find it at [app.kodo.codes/dashboard/connect](https://app.kodo.codes/dashboard/connect)) and save it to `~/.kodo/config.json`
+1. Ask for your API key (find it at [kodo.codes/dashboard/settings/api-keys](https://kodo.codes/dashboard/settings/api-keys)) and save it to `~/.kodo/config.json`
 2. Automatically register the required hooks in `~/.claude/settings.json`
 
 That's it. Start Claude Code — your sessions are tracked.

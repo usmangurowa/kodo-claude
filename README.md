@@ -4,11 +4,10 @@ Track your agentic coding sessions from [Claude Code CLI](https://docs.anthropic
 
 ## Installation
 
-### Option A — npm (recommended)
+### Option A — npx (recommended)
 
 ```bash
-npm install -g kodo-claude
-kodo-claude setup
+npx @kodocodes/claude-code setup
 ```
 
 `setup` will:
@@ -23,12 +22,12 @@ That's it. Start Claude Code — your sessions are tracked.
 If you use the [Claude Code plugin system](https://code.claude.com/docs/en/plugins):
 
 ```bash
-/plugin marketplace add usmangurowa/kodo-claude
-/plugin install kodo-claude@kodo
-kodo-claude setup
+claude plugin marketplace add https://github.com/usmangurowa/kodo-claude.git
+claude plugin install @kodocodes/claude-code@kodo
+npx @kodocodes/claude-code setup
 ```
 
-Run `kodo-claude setup` after installing to configure your API key.
+Run `npx @kodocodes/claude-code setup` after installing to configure your API key.
 
 ---
 
@@ -56,31 +55,31 @@ Add the following to `~/.claude/settings.json`:
     "PreToolUse": [
       {
         "matcher": "",
-        "hooks": [{ "type": "command", "command": "kodo-claude" }]
+        "hooks": [{ "type": "command", "command": "kodo-claude-code" }]
       }
     ],
     "PostToolUse": [
       {
         "matcher": "",
-        "hooks": [{ "type": "command", "command": "kodo-claude" }]
+        "hooks": [{ "type": "command", "command": "kodo-claude-code" }]
       }
     ],
     "UserPromptSubmit": [
       {
         "matcher": "",
-        "hooks": [{ "type": "command", "command": "kodo-claude" }]
+        "hooks": [{ "type": "command", "command": "kodo-claude-code" }]
       }
     ],
     "Stop": [
       {
         "matcher": "",
-        "hooks": [{ "type": "command", "command": "kodo-claude" }]
+        "hooks": [{ "type": "command", "command": "kodo-claude-code" }]
       }
     ],
     "SubagentStop": [
       {
         "matcher": "",
-        "hooks": [{ "type": "command", "command": "kodo-claude" }]
+        "hooks": [{ "type": "command", "command": "kodo-claude-code" }]
       }
     ]
   }
@@ -119,4 +118,4 @@ Heartbeats are automatically tagged with `editor: "claude-code"` so they appear 
 
 - Verify your API key: `cat ~/.kodo/config.json`
 - Check Claude Code is using the hook: `claude --debug`
-- Ensure the binary is in your `$PATH`: `which kodo-claude`
+- Ensure the binary is in your `$PATH`: `which kodo-claude-code`
